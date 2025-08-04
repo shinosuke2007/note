@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    margin-top: 3rem;
+}
+
+.header {
+    padding: 20px 0;
+    text-align: center;
+    line-height: 2.5rem;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+    transition: ease 0.3s;
+}
+
+button:hover {
+    background-color: #4cae4c;
+    transform: scale(1.05);
+}
+
+.note .input-box {
+    margin: 1rem auto;
+    width: 40%;
+    min-height: 300px;
+    padding: 10px;
+    border: 3px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    resize: none;
+    transition: ease 0.3s;
+    position: relative;
+}
+
+.note p img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: ease 0.3s;
+    position: absolute;
+    user-select: none;
+    right: 10px;
+    bottom: 10px;
+  
+}
+.note img:hover {
+    transform: scale(1.1);
+}
+
+.note .input-box:focus {
+    outline: none;
+    border-color: #5cb85c;
+}
